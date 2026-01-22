@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>AI Compute</h2>
+<form method="post">
+  <input name="task" placeholder="AI Task">
+  <button>Run</button>
+</form>
+<ul>
+{% for j in jobs %}
+  <li>{{j.task}} - {{j.status}}</li>
+{% endfor %}
+</ul>
+{% endblock %}

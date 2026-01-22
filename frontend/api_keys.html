@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>API Keys</h2>
+<form method="post">
+  <button>Generate Key</button>
+</form>
+<ul>
+{% for k in keys %}
+  <li>{{k.key}}</li>
+{% endfor %}
+</ul>
+{% endblock %}

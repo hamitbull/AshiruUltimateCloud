@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Admin Panel</h2>
+<h3>Users</h3>
+<ul>{% for u in users %}<li>{{u.username}}</li>{% endfor %}</ul>
+<h3>VMs</h3>
+<ul>{% for v in vms %}<li>{{v.name}} - {{v.status}}</li>{% endfor %}</ul>
+<h3>Payments</h3>
+<ul>{% for p in payments %}<li>{{p.amount}} - {{p.status}}</li>{% endfor %}</ul>
+{% endblock %}

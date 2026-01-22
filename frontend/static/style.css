@@ -1,0 +1,4 @@
+body { font-family: Arial; background: #0d1117; color: white; }
+nav a { color: #58a6ff; margin-right: 10px; text-decoration: none; }
+input, button { padding: 8px; margin: 5px; }
+button { background: #238636; color: white; border: none; }

@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Your Virtual Machines</h2>
+<form method="post" action="/vms/create">
+  <input name="name" placeholder="VM Name">
+  <button>Create</button>
+</form>
+<ul>
+{% for v in vms %}
+  <li>{{v.name}} - {{v.status}}</li>
+{% endfor %}
+</ul>
+{% endblock %}

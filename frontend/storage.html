@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Your Storage</h2>
+<form method="post">
+  <input name="name" placeholder="Bucket Name">
+  <button>Create</button>
+</form>
+<ul>
+{% for s in storage %}
+  <li>{{s.name}}</li>
+{% endfor %}
+</ul>
+{% endblock %}
